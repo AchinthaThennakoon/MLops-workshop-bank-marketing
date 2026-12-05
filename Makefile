@@ -6,7 +6,7 @@ doctor:  ## check that everything the workshop needs is ready
 	@uv run python --version
 	@uv run dvc --version
 	@docker --version
-	@echo "=== DagsHub secrets ==="
+	@echo "===  Hub secrets ==="
 	@test -n "$$DAGSHUB_OWNER" || (echo "DAGSHUB_OWNER is not set (Codespaces secret)" && exit 1)
 	@test -n "$$DAGSHUB_TOKEN" || (echo "DAGSHUB_TOKEN is not set (Codespaces secret)" && exit 1)
 	@uv run python -c "import os, sys, mlflow; \
