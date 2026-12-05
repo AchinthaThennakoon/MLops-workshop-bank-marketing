@@ -1,5 +1,5 @@
 ['remote "origin"']
-    url = https://dagshub.com/DushanJalath/mlops-bank-marketing-template.dvc
+    url = https://dagshub.com/AchinthaThennakoon/MLops-workshop-bank-marketing.dvc
     auth = basic
-    user = DushanJalath
-    password = 1d6b4d8506d7119f69a0eebc5f2e2148937e5918
+    user = AchinthaThennakoon
+    password = c270540ec3e7dbb5d6dfabe1a5ecbf794694897d
